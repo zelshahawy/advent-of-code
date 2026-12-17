@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+  </component>
+  <component name="CMakePresetLoader"><![CDATA[{
+  "useNewFormat": true
+}]]></component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated />
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="25b2f3db-f4d7-487c-a453-10c519fb401d" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../../2023/Day2-Cube-Conundrum/part1/.python-version" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2023/Day02-Cube-Conundrum/part1/.python-version" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2023/Day2-Cube-Conundrum/part1/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2023/Day02-Cube-Conundrum/part1/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2023/Day2-Cube-Conundrum/part1/inputs.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2023/Day02-Cube-Conundrum/part1/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2023/Day2-Cube-Conundrum/part1/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2023/Day02-Cube-Conundrum/part1/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2023/Day2-Cube-Conundrum/part1/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2023/Day02-Cube-Conundrum/part1/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day1-Secret-Entrance/part1/.python-version" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day01-Secret-Entrance/part1/.python-version" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day1-Secret-Entrance/part1/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day01-Secret-Entrance/part1/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day1-Secret-Entrance/part1/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day01-Secret-Entrance/part1/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day1-Secret-Entrance/part1/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day01-Secret-Entrance/part1/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day1-Secret-Entrance/part1/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day01-Secret-Entrance/part1/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day1-Secret-Entrance/part1/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day01-Secret-Entrance/part1/uv.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day1-Secret-Entrance/part2/.python-version" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day01-Secret-Entrance/part2/.python-version" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day1-Secret-Entrance/part2/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day01-Secret-Entrance/part2/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day1-Secret-Entrance/part2/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day01-Secret-Entrance/part2/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day1-Secret-Entrance/part2/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day01-Secret-Entrance/part2/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day1-Secret-Entrance/part2/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day01-Secret-Entrance/part2/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day1-Secret-Entrance/part2/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day01-Secret-Entrance/part2/uv.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day2-Gift-Shop/part1/Makefile" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day02-Gift-Shop/part1/Makefile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day2-Gift-Shop/part1/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day02-Gift-Shop/part1/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day2-Gift-Shop/part1/main" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day02-Gift-Shop/part1/main" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day2-Gift-Shop/part1/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day02-Gift-Shop/part1/main.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day2-Gift-Shop/part1/main.d" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day02-Gift-Shop/part1/main.d" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day2-Gift-Shop/part1/main.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day02-Gift-Shop/part1/main.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day2-Gift-Shop/part2/Makefile" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day02-Gift-Shop/part2/Makefile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day2-Gift-Shop/part2/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day02-Gift-Shop/part2/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day2-Gift-Shop/part2/main" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day02-Gift-Shop/part2/main" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day2-Gift-Shop/part2/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day02-Gift-Shop/part2/main.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day2-Gift-Shop/part2/main.d" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day02-Gift-Shop/part2/main.d" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day2-Gift-Shop/part2/main.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day02-Gift-Shop/part2/main.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day3-Lobby/part1/.python-version" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day03-Lobby/part1/.python-version" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day3-Lobby/part1/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day03-Lobby/part1/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day3-Lobby/part1/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day03-Lobby/part1/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day3-Lobby/part1/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day03-Lobby/part1/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day3-Lobby/part1/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day03-Lobby/part1/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day3-Lobby/part2/.python-version" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day03-Lobby/part2/.python-version" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day3-Lobby/part2/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day03-Lobby/part2/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day3-Lobby/part2/inputs.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day03-Lobby/part2/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day3-Lobby/part2/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day03-Lobby/part2/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day3-Lobby/part2/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day03-Lobby/part2/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day4-Printing-Department/part1/.python-version" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day04-Printing-Department/part1/.python-version" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day4-Printing-Department/part1/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day04-Printing-Department/part1/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day4-Printing-Department/part1/inputs.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day04-Printing-Department/part1/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day4-Printing-Department/part1/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day04-Printing-Department/part1/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day4-Printing-Department/part1/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day04-Printing-Department/part1/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day4-Printing-Department/part2/.python-version" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day04-Printing-Department/part2/.python-version" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day4-Printing-Department/part2/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day04-Printing-Department/part2/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day4-Printing-Department/part2/inputs.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day04-Printing-Department/part2/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day4-Printing-Department/part2/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day04-Printing-Department/part2/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day4-Printing-Department/part2/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day04-Printing-Department/part2/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day5-Cafeteria/part1/.python-version" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day05-Cafeteria/part1/.python-version" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day5-Cafeteria/part1/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day05-Cafeteria/part1/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day5-Cafeteria/part1/inputs.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day05-Cafeteria/part1/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day5-Cafeteria/part1/intervals.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day05-Cafeteria/part1/intervals.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day5-Cafeteria/part1/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day05-Cafeteria/part1/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day5-Cafeteria/part1/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day05-Cafeteria/part1/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day5-Cafeteria/part2/.python-version" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day05-Cafeteria/part2/.python-version" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day5-Cafeteria/part2/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day05-Cafeteria/part2/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day5-Cafeteria/part2/intervals.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day05-Cafeteria/part2/intervals.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day5-Cafeteria/part2/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day05-Cafeteria/part2/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day5-Cafeteria/part2/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day05-Cafeteria/part2/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day6-Trash-Compactor/part1/.python-version" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day06-Trash-Compactor/part1/.python-version" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day6-Trash-Compactor/part1/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day06-Trash-Compactor/part1/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day6-Trash-Compactor/part1/inputs.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day06-Trash-Compactor/part1/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day6-Trash-Compactor/part1/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day06-Trash-Compactor/part1/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day6-Trash-Compactor/part1/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day06-Trash-Compactor/part1/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day6-Trash-Compactor/part2/.python-version" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day06-Trash-Compactor/part2/.python-version" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day6-Trash-Compactor/part2/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day06-Trash-Compactor/part2/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day6-Trash-Compactor/part2/inputs.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day06-Trash-Compactor/part2/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day6-Trash-Compactor/part2/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day06-Trash-Compactor/part2/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day6-Trash-Compactor/part2/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day06-Trash-Compactor/part2/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part1/Makefile" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part1/Makefile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part1/inputs.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part1/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part1/main" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part1/main" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part1/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part1/main.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part1/main.d" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part1/main.d" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part1/main.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part1/main.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part2/.gitattributes" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part2/.gitattributes" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part2/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part2/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part2/Makefile" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part2/Makefile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part2/inputs.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part2/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part2/main" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part2/main" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part2/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part2/main.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part2/main.d" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part2/main.d" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part2/main.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part2/main.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part2/pixi.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part2/pixi.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day7-Laboratories/part2/pixi.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day07-Laboratories/part2/pixi.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day8-Playground/part1/.python-version" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day08-Playground/part1/.python-version" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day8-Playground/part1/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day08-Playground/part1/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day8-Playground/part1/inputs.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day08-Playground/part1/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day8-Playground/part1/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day08-Playground/part1/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day8-Playground/part1/pyproject.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day08-Playground/part1/pyproject.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day8-Playground/part1/union_find.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day08-Playground/part1/union_find.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../2025/Day8-Playground/part1/uv.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../../2025/Day08-Playground/part1/uv.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day1:Dusty-Shed/parttwo/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day01-Dusty-Shed/part2/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day1:Dusty-Shed/parttwo/main" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day01-Dusty-Shed/part2/main" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day1:Dusty-Shed/parttwo/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day01-Dusty-Shed/part2/main.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day2:Fulminating-Farmland/partone/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day02-Fulminating-Farmland/part1/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day2:Fulminating-Farmland/partone/main" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day02-Fulminating-Farmland/part1/main" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day2:Fulminating-Farmland/partone/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day02-Fulminating-Farmland/part1/main.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day2:Fulminating-Farmland/parttwo/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day02-Fulminating-Farmland/part2/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day2:Fulminating-Farmland/parttwo/main" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day02-Fulminating-Farmland/part2/main" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day2:Fulminating-Farmland/parttwo/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day02-Fulminating-Farmland/part2/main.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/partone/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part1/Cargo.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/partone/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part1/Cargo.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/partone/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part1/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/partone/src/main.rs" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part1/src/main.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/partone/target/.rustc_info.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part1/target/.rustc_info.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/partone/target/CACHEDIR.TAG" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part1/target/CACHEDIR.TAG" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/partone/target/debug/.cargo-artifact-lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part1/target/debug/.cargo-artifact-lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/partone/target/debug/.cargo-build-lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part1/target/debug/.cargo-build-lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/partone/target/debug/.cargo-lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part1/target/debug/.cargo-lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/partone/target/flycheck0/stderr" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part1/target/flycheck0/stderr" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/partone/target/flycheck0/stdout" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part1/target/flycheck0/stdout" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/Cargo.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/Cargo.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/src/main.rs" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/src/main.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/.rustc_info.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/.rustc_info.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/CACHEDIR.TAG" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/CACHEDIR.TAG" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.cargo-artifact-lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.cargo-artifact-lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.cargo-build-lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.cargo-build-lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.cargo-lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.cargo-lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.fingerprint/day_three-0ff86bd5e4382e81/bin-day_three" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.fingerprint/day_three-0ff86bd5e4382e81/bin-day_three" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.fingerprint/day_three-0ff86bd5e4382e81/bin-day_three.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.fingerprint/day_three-0ff86bd5e4382e81/bin-day_three.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.fingerprint/day_three-0ff86bd5e4382e81/dep-bin-day_three" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.fingerprint/day_three-0ff86bd5e4382e81/dep-bin-day_three" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.fingerprint/day_three-0ff86bd5e4382e81/invoked.timestamp" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.fingerprint/day_three-0ff86bd5e4382e81/invoked.timestamp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.fingerprint/day_three-89c4bd3cdbd880ea/bin-day_three" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.fingerprint/day_three-89c4bd3cdbd880ea/bin-day_three" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.fingerprint/day_three-89c4bd3cdbd880ea/bin-day_three.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.fingerprint/day_three-89c4bd3cdbd880ea/bin-day_three.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.fingerprint/day_three-89c4bd3cdbd880ea/dep-bin-day_three" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.fingerprint/day_three-89c4bd3cdbd880ea/dep-bin-day_three" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.fingerprint/day_three-89c4bd3cdbd880ea/invoked.timestamp" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.fingerprint/day_three-89c4bd3cdbd880ea/invoked.timestamp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.fingerprint/day_three-c02cfdc893b96c0a/dep-test-bin-day_three" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.fingerprint/day_three-c02cfdc893b96c0a/dep-test-bin-day_three" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.fingerprint/day_three-c02cfdc893b96c0a/invoked.timestamp" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.fingerprint/day_three-c02cfdc893b96c0a/invoked.timestamp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.fingerprint/day_three-c02cfdc893b96c0a/test-bin-day_three" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.fingerprint/day_three-c02cfdc893b96c0a/test-bin-day_three" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/.fingerprint/day_three-c02cfdc893b96c0a/test-bin-day_three.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/.fingerprint/day_three-c02cfdc893b96c0a/test-bin-day_three.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/day_three" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/day_three" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/day_three.d" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/day_three.d" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-0ff86bd5e4382e81.d" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-0ff86bd5e4382e81.d" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.1hwa4wnxfe0fux3aaroq78hgl.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.1hwa4wnxfe0fux3aaroq78hgl.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.1qich45k8ikmw4h0vf5llv1ud.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.1qich45k8ikmw4h0vf5llv1ud.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.1vd0jtg01id6wbcj4ofqxic7j.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.1vd0jtg01id6wbcj4ofqxic7j.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.29mbgazqyxt81arnm4qlnq637.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.29mbgazqyxt81arnm4qlnq637.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.2dp5j5ownyx9ef1q13eti05vq.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.2dp5j5ownyx9ef1q13eti05vq.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.2xijw6uveleits51f4ykwck57.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.2xijw6uveleits51f4ykwck57.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.4cwu2pqa6ndmeru8yvcddlrwj.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.4cwu2pqa6ndmeru8yvcddlrwj.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.4gaup2zkci5noownr0lm1pj0h.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.4gaup2zkci5noownr0lm1pj0h.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.5wsw5irl74zi3bamtk2mk36gg.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.5wsw5irl74zi3bamtk2mk36gg.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.6169glhqtokw25g3g037rtpc2.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.6169glhqtokw25g3g037rtpc2.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.7m4wva8rfyovpenmlt50xqwqq.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.7m4wva8rfyovpenmlt50xqwqq.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.9p7thmvkhm6b2cidp0ml4rik9.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.9p7thmvkhm6b2cidp0ml4rik9.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.a33luo3q9yuzgl1ntm70s1j7x.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.a33luo3q9yuzgl1ntm70s1j7x.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.ad6t4staxwqtyzl06dwuqdt7h.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.ad6t4staxwqtyzl06dwuqdt7h.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.akd7fk18do279j6cuj2auu4im.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.akd7fk18do279j6cuj2auu4im.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.an22qysxg11sgsgk5k3j3z9p4.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.an22qysxg11sgsgk5k3j3z9p4.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.azyqo376mcei43x7121mhockp.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.azyqo376mcei43x7121mhockp.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.b1cjq6vdgba5h5mwmgctbp7xo.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.b1cjq6vdgba5h5mwmgctbp7xo.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.b6gnvr1ld3i9t8bcn4rxb1wpf.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.b6gnvr1ld3i9t8bcn4rxb1wpf.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.ceq3gstbaox82jym6v6lzldf0.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.ceq3gstbaox82jym6v6lzldf0.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.d" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.d" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.d7yd3ea4zwymsnk5k6nxbxs34.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.d7yd3ea4zwymsnk5k6nxbxs34.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.eor4zqdunqbwm1x7d5wbwc22m.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.eor4zqdunqbwm1x7d5wbwc22m.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-89c4bd3cdbd880ea.f08qcim1fwevpxbb7l4ahvv49.1a41tri.rcgu.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-89c4bd3cdbd880ea.f08qcim1fwevpxbb7l4ahvv49.1a41tri.rcgu.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/day_three-c02cfdc893b96c0a.d" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/day_three-c02cfdc893b96c0a.d" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/libday_three-0ff86bd5e4382e81.rmeta" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/libday_three-0ff86bd5e4382e81.rmeta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/deps/libday_three-c02cfdc893b96c0a.rmeta" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/deps/libday_three-c02cfdc893b96c0a.rmeta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuwemnv-1utpmnx-working/dep-graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuwemnv-1utpmnx-working/dep-graph.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuwemnv-1utpmnx-working/dep-graph.part.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuwemnv-1utpmnx-working/dep-graph.part.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuwemnv-1utpmnx-working/query-cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuwemnv-1utpmnx-working/query-cache.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuwemnv-1utpmnx-working/work-products.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuwemnv-1utpmnx-working/work-products.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuwemnv-1utpmnx.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuwemnv-1utpmnx.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuypx3j-0u9cd3x-5hrvaa73qav8wj3ekng0p8oq5/dep-graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuypx3j-0u9cd3x-5hrvaa73qav8wj3ekng0p8oq5/dep-graph.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuypx3j-0u9cd3x-5hrvaa73qav8wj3ekng0p8oq5/query-cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuypx3j-0u9cd3x-5hrvaa73qav8wj3ekng0p8oq5/query-cache.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuypx3j-0u9cd3x-5hrvaa73qav8wj3ekng0p8oq5/work-products.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuypx3j-0u9cd3x-5hrvaa73qav8wj3ekng0p8oq5/work-products.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuypx3j-0u9cd3x.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wuypx3j-0u9cd3x.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wv1oq5m-0gt375c-99zkca66tvw1nlsobho6oomkz/dep-graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wv1oq5m-0gt375c-99zkca66tvw1nlsobho6oomkz/dep-graph.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wv1oq5m-0gt375c-99zkca66tvw1nlsobho6oomkz/query-cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wv1oq5m-0gt375c-99zkca66tvw1nlsobho6oomkz/query-cache.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wv1oq5m-0gt375c-99zkca66tvw1nlsobho6oomkz/work-products.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wv1oq5m-0gt375c-99zkca66tvw1nlsobho6oomkz/work-products.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wv1oq5m-0gt375c.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-19mr56lw3oimi/s-hp1wv1oq5m-0gt375c.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuwemnu-1ai2l12-working/dep-graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuwemnu-1ai2l12-working/dep-graph.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuwemnu-1ai2l12-working/dep-graph.part.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuwemnu-1ai2l12-working/dep-graph.part.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuwemnu-1ai2l12-working/query-cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuwemnu-1ai2l12-working/query-cache.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuwemnu-1ai2l12-working/work-products.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuwemnu-1ai2l12-working/work-products.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuwemnu-1ai2l12.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuwemnu-1ai2l12.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuypx3i-1ivbahk-0yca7veodcs1voucuw0htkvo1/dep-graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuypx3i-1ivbahk-0yca7veodcs1voucuw0htkvo1/dep-graph.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuypx3i-1ivbahk-0yca7veodcs1voucuw0htkvo1/query-cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuypx3i-1ivbahk-0yca7veodcs1voucuw0htkvo1/query-cache.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuypx3i-1ivbahk-0yca7veodcs1voucuw0htkvo1/work-products.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuypx3i-1ivbahk-0yca7veodcs1voucuw0htkvo1/work-products.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuypx3i-1ivbahk.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wuypx3i-1ivbahk.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wv1oq5q-1mdb4jk-6wwyiz0vlv04afd458pj7on1t/dep-graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wv1oq5q-1mdb4jk-6wwyiz0vlv04afd458pj7on1t/dep-graph.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wv1oq5q-1mdb4jk-6wwyiz0vlv04afd458pj7on1t/query-cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wv1oq5q-1mdb4jk-6wwyiz0vlv04afd458pj7on1t/query-cache.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wv1oq5q-1mdb4jk-6wwyiz0vlv04afd458pj7on1t/work-products.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wv1oq5q-1mdb4jk-6wwyiz0vlv04afd458pj7on1t/work-products.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wv1oq5q-1mdb4jk.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3eoikn1lafpns/s-hp1wv1oq5q-1mdb4jk.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/1hwa4wnxfe0fux3aaroq78hgl.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/1hwa4wnxfe0fux3aaroq78hgl.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/1qich45k8ikmw4h0vf5llv1ud.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/1qich45k8ikmw4h0vf5llv1ud.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/1vd0jtg01id6wbcj4ofqxic7j.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/1vd0jtg01id6wbcj4ofqxic7j.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/29mbgazqyxt81arnm4qlnq637.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/29mbgazqyxt81arnm4qlnq637.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/2dp5j5ownyx9ef1q13eti05vq.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/2dp5j5ownyx9ef1q13eti05vq.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/2xijw6uveleits51f4ykwck57.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/2xijw6uveleits51f4ykwck57.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/4cwu2pqa6ndmeru8yvcddlrwj.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/4cwu2pqa6ndmeru8yvcddlrwj.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/4gaup2zkci5noownr0lm1pj0h.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/4gaup2zkci5noownr0lm1pj0h.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/5wsw5irl74zi3bamtk2mk36gg.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/5wsw5irl74zi3bamtk2mk36gg.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/6169glhqtokw25g3g037rtpc2.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/6169glhqtokw25g3g037rtpc2.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/7m4wva8rfyovpenmlt50xqwqq.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/7m4wva8rfyovpenmlt50xqwqq.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/9p7thmvkhm6b2cidp0ml4rik9.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/9p7thmvkhm6b2cidp0ml4rik9.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/a33luo3q9yuzgl1ntm70s1j7x.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/a33luo3q9yuzgl1ntm70s1j7x.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/ad6t4staxwqtyzl06dwuqdt7h.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/ad6t4staxwqtyzl06dwuqdt7h.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/akd7fk18do279j6cuj2auu4im.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/akd7fk18do279j6cuj2auu4im.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/an22qysxg11sgsgk5k3j3z9p4.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/an22qysxg11sgsgk5k3j3z9p4.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/azyqo376mcei43x7121mhockp.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/azyqo376mcei43x7121mhockp.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/b1cjq6vdgba5h5mwmgctbp7xo.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/b1cjq6vdgba5h5mwmgctbp7xo.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/b6gnvr1ld3i9t8bcn4rxb1wpf.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/b6gnvr1ld3i9t8bcn4rxb1wpf.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/ceq3gstbaox82jym6v6lzldf0.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/ceq3gstbaox82jym6v6lzldf0.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/d7yd3ea4zwymsnk5k6nxbxs34.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/d7yd3ea4zwymsnk5k6nxbxs34.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/dep-graph.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/dep-graph.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/eor4zqdunqbwm1x7d5wbwc22m.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/eor4zqdunqbwm1x7d5wbwc22m.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/f08qcim1fwevpxbb7l4ahvv49.o" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/f08qcim1fwevpxbb7l4ahvv49.o" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/query-cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/query-cache.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/work-products.bin" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd-epng6nbu22v3q73kbtziz0zz0/work-products.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd.lock" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/debug/incremental/day_three-3hvgr0gnggx81/s-hp1wv8b2ey-16ym8hd.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/flycheck0/stderr" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/flycheck0/stderr" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Day3-Foggy-Forest/parttwo/target/flycheck0/stdout" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day03-Foggy-Forest/part2/target/flycheck0/stdout" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day04-Perilous-Pier/part1/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/c_cpp_properties.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day04-Perilous-Pier/part1/.idea/c_cpp_properties.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day04-Perilous-Pier/part1/.idea/editor.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day04-Perilous-Pier/part1/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day04-Perilous-Pier/part1/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/partone.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day04-Perilous-Pier/part1/.idea/partone.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day04-Perilous-Pier/part1/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day04-Perilous-Pier/part1/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day04-Perilous-Pier/part1/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day04-Perilous-Pier/part1/main.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../parttwo/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day04-Perilous-Pier/part2/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../parttwo/input.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day04-Perilous-Pier/part2/input.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../parttwo/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../Day04-Perilous-Pier/part2/main.cpp" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000074723838621" />
+      <entry key="MS500" value="1.094339123032535" />
+      <entry key="S2" value="1.5542101551090304" />
+      <entry key="S5" value="1.7970643603091865" />
+      <entry key="S10" value="2.0084566822863357" />
+      <entry key="S30" value="3.0085825945061764" />
+      <entry key="S60" value="6.453144991050384" />
+      <entry key="M2" value="18.460278263131173" />
+      <entry key="M5" value="56.052964365866345" />
+      <entry key="M10" value="100.17399022659517" />
+      <entry key="M15" value="126.57561994811886" />
+      <entry key="M30" value="163.71649152894074" />
+      <entry key="H1" value="187.90170510396067" />
+      <entry key="H2" value="201.7706212839091" />
+      <entry key="H4" value="209.20615906693527" />
+      <entry key="D1" value="215.67533022051836" />
+      <entry key="W1" value="216.81012124933048" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="6.174430831336729E-107" />
+      <entry key="MS500" value="5.729535121671396E-22" />
+      <entry key="S2" value="4.892488871621123E-6" />
+      <entry key="S5" value="0.00751297491182056" />
+      <entry key="S10" value="0.08667743633300702" />
+      <entry key="S30" value="0.4455450471854659" />
+      <entry key="S60" value="0.7490071609095319" />
+      <entry key="M2" value="1.4288418366223075" />
+      <entry key="M5" value="3.610453477340271" />
+      <entry key="M10" value="5.740361529252391" />
+      <entry key="M15" value="6.835099560917066" />
+      <entry key="M30" value="8.22368744572799" />
+      <entry key="H1" value="9.056306611170424" />
+      <entry key="H2" value="9.513258999287345" />
+      <entry key="H4" value="9.752770746840062" />
+      <entry key="D1" value="9.95824727015098" />
+      <entry key="W1" value="9.994021748994275" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.10732384315772298" />
+      <entry key="MS500" value="0.7193756875037581" />
+      <entry key="S2" value="1.4253062793124844" />
+      <entry key="S5" value="1.7467202607081707" />
+      <entry key="S10" value="2.0608097040523665" />
+      <entry key="S30" value="3.43515907966972" />
+      <entry key="S60" value="7.18316556194798" />
+      <entry key="M2" value="19.850315025025154" />
+      <entry key="M5" value="59.5932430222871" />
+      <entry key="M10" value="105.84446123602675" />
+      <entry key="M15" value="133.3503867650544" />
+      <entry key="M30" value="171.9004996423264" />
+      <entry key="H1" value="196.9351197066853" />
+      <entry key="H2" value="211.2715664114614" />
+      <entry key="H4" value="218.9525412652843" />
+      <entry key="D1" value="225.6324792415185" />
+      <entry key="W1" value="226.80398526758918" />
+    </decayedShown>
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2026" />
+    <option name="minorVersion" value="3.1" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NayjDB6YkMucVwN8gm0NgQOPXT" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CMake Application.partone.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "cmake.workspace.lastReloadFailed": "true",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SelectedDebugProfileService"><![CDATA[{
+  "modificationCount": 5
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="25b2f3db-f4d7-487c-a453-10c519fb401d" name="Changes" comment="" />
+      <created>1797499606345</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797499606345</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+    <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+</project>
