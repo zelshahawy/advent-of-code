@@ -1,0 +1,5 @@
+# Fallback for C++ files without a compile_commands.json (e.g. bare main.cpp days)
+If:
+  PathMatch: .*\.(cpp|cc|cxx|hpp|hh|h)
+CompileFlags:
+  Add: [-std=c++23, -Wall, -Wextra]
